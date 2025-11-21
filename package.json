@@ -1,0 +1,21 @@
+{
+  "name": "modrinth-alex-game",
+  "version": "1.0.0",
+  "description": "Mirda Games: Alex the King - A voxel-based adventure game",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": ["game", "voxel", "minecraft", "3d", "threejs"],
+  "author": "Mirda Games",
+  "license": "MIT",
+  "dependencies": {
+    "three": "^0.160.0"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0"
+  }
+}
