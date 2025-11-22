@@ -68,6 +68,30 @@ export class World {
 
         // Create a demonstration tower
         this.createTower(15, 0, 15, 3, 20, 0x4DA6FF);
+
+        // Generate Lica's Altar
+        this.generateAltar();
+    }
+
+    generateAltar() {
+        const x = 50;
+        const z = 50;
+        const y = 10;
+        this.altarPosition = new THREE.Vector3(x, y + 5, z);
+
+        // Base
+        this.createPlatform(x, y, z, 12, 2, 12, 0x222222); // Dark base
+
+        // Pillars
+        this.createTower(x - 5, y, z - 5, 1, 8, 0x440044);
+        this.createTower(x + 5, y, z - 5, 1, 8, 0x440044);
+        this.createTower(x - 5, y, z + 5, 1, 8, 0x440044);
+        this.createTower(x + 5, y, z + 5, 1, 8, 0x440044);
+
+        // Central Pedestal
+        this.createPlatform(x, y + 2, z, 4, 1, 4, 0x660066);
+
+        console.log('⚡ Altar generated at', x, y, z);
     }
 
     createPlatform(x, y, z, width, height, depth, color) {
