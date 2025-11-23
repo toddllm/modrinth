@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "lica_mod",
+  "version": "${version}",
+  "name": "Lica Mod",
+  "description": "Adds Mylocs Lica to Minecraft",
+  "authors": [
+    "Mirda Games"
+  ],
+  "contact": {
+    "homepage": "https://fabricmc.net/",
+    "sources": "https://github.com/FabricMC/fabric-example-mod"
+  },
+  "license": "MIT",
+  "icon": "assets/lica_mod/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.mirdagames.licamod.LicaMod"
+    ],
+    "client": [
+      "com.mirdagames.licamod.client.LicaModClient"
+    ]
+  },
+  "mixins": [
+  ],
+  "depends": {
+    "fabricloader": ">=0.15.11",
+    "minecraft": "~1.21",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "another-mod": "*"
+  }
+}

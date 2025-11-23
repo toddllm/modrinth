@@ -1,0 +1,7 @@
+build/
+.gradle/
+run/
+gradle.zip
+gradle_dist/
+*.log
+*.log.gz
